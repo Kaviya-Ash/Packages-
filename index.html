@@ -5,14 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ELITE FOOD PACKAGING</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
 </head>
 <body>
     <div class="container">
         <!-- Header -->
         <header>
             <div class="logo">
-                <img src="WhatsApp Image 2025-02-13 at 10.03.27_e0ac1819.jpg" alt="Company Logo">
+                <img src="images/WhatsApp Image 2025-02-13 at 10.03.27_e0ac1819.jpg" alt="Company Logo">
             </div>
             <h1 class="main-title">ELITE FOOD PACKAGING</h1>
             <div class="theme-board"></div>
@@ -31,8 +30,7 @@
 
         <!-- Hero Image -->
         <div class="hero">
-            <img src="WhatsApp Image 2025-02-13 at 04.34.26_6a826c69.jpg" alt="Sustainable Packaging">
-
+            <img src="images/WhatsApp Image 2025-02-13 at 04.34.26_6a826c69.jpg" alt="Sustainable Packaging">
         </div>
         
         <!-- About Section -->
@@ -41,7 +39,7 @@
             <p>
                 Elite Food Packaging, established in 2017 by Honourable Ash Ketchum, is a pioneer in innovative and sustainable food packaging solutions. We are dedicated to creating eco-friendly packaging that not only protects food but also minimizes environmental impact. By using biodegradable, recyclable, and compostable materials, we ensure that our products contribute to a greener future.
                 
-                Our commitment to sustainability drives us to continuously innovate, developing cutting-edge packaging solutions that meet the evolving needs of businesses while reducing plastic waste. At Elite Food Packaging, we believe that sustainability and functionality go hand in hand, making eco-conscious choices accessible without compromising on quality. At Elite Food Packaging, our motto—"Everything" - reflects our commitment to providing everything you need when it comes to food packaging. Whether it’s quality, sustainability, customization, or reliability, we ensure that our packaging solutions cover every aspect of your business’s needs
+                Our commitment to sustainability drives us to continuously innovate, developing cutting-edge packaging solutions that meet the evolving needs of businesses while reducing plastic waste. At Elite Food Packaging, we believe that sustainability and functionality go hand in hand, making eco-conscious choices accessible without compromising on quality. At Elite Food Packaging, our motto—"Everything" - reflects our commitment to providing everything you need when it comes to food packaging. Whether it's quality, sustainability, customization, or reliability, we ensure that our packaging solutions cover every aspect of your business's needs.
             </p>
         </section>
 
@@ -50,42 +48,42 @@
             <h2>Our Products</h2>
             <div class="product-grid">
                 <div class="product">
-                    <img src="WhatsApp Image 2025-02-13 at 07.08.15_79d83dd1.jpg" alt="Biodegradable Bag">
+                    <img src="images/WhatsApp Image 2025-02-13 at 07.08.15_79d83dd1.jpg" alt="Biodegradable Bag">
                     <button class="product-btn" data-target="bio">BIODEGRADABLE BAG</button>
                     <p id="bio" class="description hidden"> 100% Eco-Friendly – Made from plant-based or compostable materials, reducing plastic waste.<br>
                         Durable & Strong – Designed to hold food and groceries without breaking.<br>
                         Customizable – Get your brand logo printed for a professional touch.<br>
                          Safe for Food & Nature – Non-toxic, odorless, and decomposes naturally.<br><br>
                         Join the Green Movement!<br>
-                        Switch to biodegradable bags today and make a positive impact on the planet.</p>
+                        Switch to biodegradable bags today and make a positive impact on the planet.</p>
                 </div>
                 <div class="product">
-                    <img src="WhatsApp Image 2025-02-13 at 07.04.50_cc7d3299.jpg" alt="Eco-Friendly Paper Cup">
+                    <img src="images/WhatsApp Image 2025-02-13 at 07.04.50_cc7d3299.jpg" alt="Eco-Friendly Paper Cup">
                     <button class="product-btn" data-target="paper">Eco-Friendly Paper Cup</button>
                     <p id="paper" class="description hidden"> Eco-Friendly & Biodegradable – Reduces plastic waste and decomposes naturally.<br>
                          Leak-Proof & Durable – High-quality materials for a spill-free experience.<br>
                          Custom Branding Available – Print your logo and promote your brand.<br>
                          Safe & Non-Toxic – Made from food-grade, chemical-free materials.<br><br>
                          Make a Difference—One Cup at a Time!<br>
-                        Choose sustainability without compromising quality.</p>
+                        Choose sustainability without compromising quality.</p>
                 </div>
                 <div class="product">
-                    <img src="WhatsApp Image 2025-02-13 at 07.12.39_9340155a.jpg" alt="Compostable Container">
+                    <img src="images/WhatsApp Image 2025-02-13 at 07.12.39_9340155a.jpg" alt="Compostable Container">
                     <button class="product-btn" data-target="container">Compostable Container</button>
                     <p id="container" class="description hidden"> 100% Compostable & Biodegradable – Breaks down naturally without harming the planet.<br>
                          Durable & Leak-Proof – Strong enough for hot and cold foods.<br>
                          Food-Safe & Non-Toxic – Made from chemical-free, eco-friendly materials.<br>
                          Custom Branding Available – Showcase your brand with sustainable packaging.<br><br>
                          Sustainable Packaging for a Greener Future!<br>
-                        Join the movement toward an eco-friendly tomorrow with our compostable containers</p>
+                        Join the movement toward an eco-friendly tomorrow with our compostable containers</p>
                 </div>
                 <div class="product">
-                    <img src="WhatsApp Image 2025-02-13 at 07.08.39_629af374.jpg" alt="Recycled Packaging">
+                    <img src="images/WhatsApp Image 2025-02-13 at 07.08.39_629af374.jpg" alt="Recycled Packaging">
                     <button class="product-btn" data-target="recycled">Recycled Packaging</button>
                     <p id="recycled" class="description hidden"> Made from 100% Recycled Materials – Minimizes waste and promotes sustainability.<br>
                         Strong & Reliable – Durable enough for food, retail, and shipping.<br>
                          Eco-Friendly & Recyclable – Helps reduce carbon footprint.<br>
-                         Custom Branding Available – Show your customers you care about the environment.</p>
+                         Custom Branding Available – Show your customers you care about the environment.</p>
                 </div>
             </div>
         </section>
@@ -158,7 +156,7 @@
 
                 <!-- Buttons -->
                 <div class="order-buttons">
-                    <button type="button" onclick="calculateTotal()">Calculate Total</button>
+                    <button type="button" id="calculateBtn">Calculate Total</button>
                     <button type="submit">Place Order</button>
                 </div>
             </form>
@@ -223,9 +221,11 @@
     <div id="qrModal" class="modal">
         <div class="modal-content">
             <h2>SCAN THE QR CODE FOR ONLINE PAYMENT</h2>
-            <img src="WhatsApp Image 2025-02-13 at 08.16.58_a0b91848.jpg" alt="QR Code">
-            <button onclick="closeQRModal()">Close</button>
+            <img src="images/WhatsApp Image 2025-02-13 at 08.16.58_a0b91848.jpg" alt="QR Code">
+            <button id="closeQRModal">Close</button>
         </div>
     </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
